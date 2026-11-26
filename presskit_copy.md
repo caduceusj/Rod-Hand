@@ -76,7 +76,7 @@ ROD HAND começou em agosto de 2026 como um protótipo de pebolim: uma mesa, a f
 
 ## PDF
 
-`ROD_HAND_press_kit.pdf` (português) e `ROD_HAND_press_kit_EN.pdf` (inglês): 9 páginas A4 com a capa, a ficha e a descrição, os destaques, o bar e a rua, as partidas com poderes, o sonho e a madrugada, o inferno, os modos de jogo, a equipe e o contato. Cada um tem uns 28 MB, porque as capturas entram sem perda. Para mandar por e-mail, mande o link do press kit: https://caduceusj.github.io/Rod-Hand/
+`ROD_HAND_press_kit.pdf` (português) e `ROD_HAND_press_kit_EN.pdf` (inglês): 9 páginas A4 com a capa, a ficha e a descrição, os destaques, o bar e a rua, as partidas com poderes, o sonho e a madrugada, o inferno, os modos de jogo, a equipe e o contato. Cada um tem uns 28 MB, porque as capturas entram sem perda. Para mandar por e-mail, mande o link do press kit: https://rod-hand.github.io/
 
 ## Logo e ícone
 
@@ -110,7 +110,7 @@ CaduceusJ é um desenvolvedor independente brasileiro. ROD HAND junta duas coisa
 ## Contato
 
 - Imprensa, criadores e parcerias: joaoanisiomn@gmail.com
-- Press kit: https://caduceusj.github.io/Rod-Hand/
+- Press kit: https://rod-hand.github.io/
 - O pedido é divulgação: o jogo procura parceiros de marketing, imprensa e criadores de conteúdo de terror.
 
 ---
@@ -187,7 +187,7 @@ ROD HAND started in August 2026 as a foosball prototype: one table, the ball phy
 
 ## PDF
 
-`ROD_HAND_press_kit_EN.pdf` (English) and `ROD_HAND_press_kit.pdf` (Portuguese): 9 A4 pages with the cover, the fact sheet and description, the features, the bar and the street, power matches, the dream and the small hours, hell, the game modes, the team and the contact. Each is about 28 MB because the screenshots are lossless, so share the press kit link instead of attaching it: https://caduceusj.github.io/Rod-Hand/
+`ROD_HAND_press_kit_EN.pdf` (English) and `ROD_HAND_press_kit.pdf` (Portuguese): 9 A4 pages with the cover, the fact sheet and description, the features, the bar and the street, power matches, the dream and the small hours, hell, the game modes, the team and the contact. Each is about 28 MB because the screenshots are lossless, so share the press kit link instead of attaching it: https://rod-hand.github.io/
 
 ## Logo and icon
 
@@ -221,5 +221,5 @@ CaduceusJ is an independent developer from Brazil. ROD HAND brings together two 
 ## Contact
 
 - Press, content creators and partnerships: joaoanisiomn@gmail.com
-- Press kit: https://caduceusj.github.io/Rod-Hand/
+- Press kit: https://rod-hand.github.io/
 - What we are looking for is reach: the game is looking for marketing partners, press and horror content creators.

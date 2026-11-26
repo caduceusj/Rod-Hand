@@ -1,6 +1,6 @@
 # ROD HAND — press kit
 
-**Site:** https://caduceusj.github.io/Rod-Hand/
+**Site:** https://rod-hand.github.io/
 
 Press kit de ROD HAND, terror psicológico em primeira pessoa jogado numa mesa de pebolim. Desenvolvido por CaduceusJ e publicado pela ACTSAN Games. Este repositório guarda só o press kit, que é o site do GitHub Pages; o jogo não está aqui.
 
